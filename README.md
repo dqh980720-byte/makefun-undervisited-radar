@@ -64,9 +64,8 @@ Each case runs twice with byte-identical output, well under the 2 s cap
 p01 is the known miss: its two breakouts are the most marginal in the
 practice set (a near-25k game needing only a few percent daily growth to
 barely cross 100k; a 3-day-old launch whose first days were already
-declining). Its 0.17 still clears the 0.2 hidden bar only if the hidden
-bar for such a week is 0.2 — no tuning was forced on it, to avoid
-overfitting the practice set.
+declining). Its 0.17 is below even the 0.2 hidden bar — no tuning was
+forced on it, to avoid overfitting the practice set.
 
 ## Repository
 
